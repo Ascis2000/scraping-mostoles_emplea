@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visualizador de Ofertas — Móstoles Emplea</title>
+    <style>
+        :root {
+            --bg: #f4f6f9;
+            --surface: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #cbd5e1;
+            --accent: #0f4c81;
+            --accent-soft: #e0eef9;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.45;
+        }
+
+        header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 1.25rem 1.5rem;
+        }
+
+        header h1 {
+            margin: 0 0 0.25rem;
+            font-size: 1.35rem;
+        }
+
+        header p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 1.25rem auto 2.5rem;
+            padding: 0 1.25rem;
+        }
+
+        .panel-filtros {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 0.85rem;
+            align-items: end;
+            margin-bottom: 1rem;
+        }
+
+        .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .campo label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--muted);
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            padding: 0.5rem 0.65rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.92rem;
+            background: #fff;
+            color: var(--text);
+        }
+
+        .acciones-barra {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .botones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        button,
+        .btn-archivo {
+            padding: 0.5rem 0.85rem;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: var(--surface);
+            color: var(--text);
+            font-size: 0.88rem;
+            cursor: pointer;
+        }
+
+        button.primario {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #fff;
+        }
+
+        .btn-archivo input {
+            display: none;
+        }
+
+        .contador {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .grid-ofertas {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 1rem;
+        }
+
+        .tarjeta {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .tarjeta-cabecera {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .ref {
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.78rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+
+        .titulo {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem 0.75rem;
+            font-size: 0.82rem;
+            color: var(--muted);
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 0.5rem 0;
+        }
+
+        .descripcion {
+            margin: 0;
+            font-size: 0.86rem;
+            white-space: pre-line;
+            max-height: 220px;
+            overflow-y: auto;
+            background: #f8fafc;
+            padding: 0.6rem;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .aviso {
+            background: #fffbeb;
+            border: 1px solid #fcd34d;
+            color: #78350f;
+            padding: 0.85rem 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Visualizador de Ofertas — Móstoles Emplea</h1>
+        <p>Consulta y filtrado local sobre los datos extraídos en <code>ofertas.json</code></p>
+    </header>
+
+    <div class="container">
+        <div id="aviso" class="aviso" style="display: none;"></div>
+
+        <section class="panel-filtros" aria-label="Filtros de ofertas">
+            <div class="campo">
+                <label for="filtroTexto">Buscar texto / palabra clave</label>
+                <input id="filtroTexto" type="text" placeholder="Ej. auxiliar, soldadura, ISO..." />
+            </div>
+
+            <div class="campo">
+                <label for="filtroContrato">Tipo de contrato</label>
+                <select id="filtroContrato">
+                    <option value="todas">Todos</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="filtroJornada">Jornada laboral</label>
+                <select id="filtroJornada">
+                    <option value="todas">Todas</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="filtroZona">Zona</label>
+                <select id="filtroZona">
+                    <option value="todas">Todas</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="filtroPlazas">Mínimo de plazas</label>
+                <input id="filtroPlazas" type="number" min="0" value="0" />
+            </div>
+        </section>
+
+        <div class="acciones-barra">
+            <div id="contador" class="contador">Cargando ofertas...</div>
+            <div class="botones">
+                <button id="btnLimpiar" type="button">Limpiar filtros</button>
+                <label class="btn-archivo">
+                    Cargar ofertas.json
+                    <input id="inputArchivo" type="file" accept=".json,application/json" />
+                </label>
+            </div>
+        </div>
+
+        <main id="contenedorOfertas" class="grid-ofertas"></main>
+    </div>
+
+    <script>
+        const estado = {
+            todasLasOfertas: [],
+            filtradas: [],
+        };
+
+        const el = {
+            aviso: document.getElementById('aviso'),
+            texto: document.getElementById('filtroTexto'),
+            contrato: document.getElementById('filtroContrato'),
+            jornada: document.getElementById('filtroJornada'),
+            zona: document.getElementById('filtroZona'),
+            plazas: document.getElementById('filtroPlazas'),
+            btnLimpiar: document.getElementById('btnLimpiar'),
+            inputArchivo: document.getElementById('inputArchivo'),
+            contador: document.getElementById('contador'),
+            contenedor: document.getElementById('contenedorOfertas'),
+        };
+
+        function mostrarAviso(mensaje) {
+            el.aviso.textContent = mensaje;
+            el.aviso.style.display = mensaje ? 'block' : 'none';
+        }
+
+        function poblarSelectUnicos(selectEl, valores) {
+            const valorActual = selectEl.value;
+            const unicos = [...new Set(valores.filter(Boolean))].sort((a, b) =>
+                a.localeCompare(b, 'es')
+            );
+
+            selectEl.innerHTML = '<option value="todas">Todas / Todos</option>';
+            for (const val of unicos) {
+                const opt = document.createElement('option');
+                opt.value = val;
+                opt.textContent = val;
+                selectEl.appendChild(opt);
+            }
+
+            if ([...selectEl.options].some((o) => o.value === valorActual)) {
+                selectEl.value = valorActual;
+            }
+        }
+
+        function actualizarOpcionesFiltros(ofertas) {
+            poblarSelectUnicos(
+                el.contrato,
+                ofertas.map((o) => o.detalles?.tipo_de_contrato)
+            );
+            poblarSelectUnicos(
+                el.jornada,
+                ofertas.map((o) => o.detalles?.jornada_laboral)
+            );
+            poblarSelectUnicos(
+                el.zona,
+                ofertas.map((o) => o.detalles?.zona)
+            );
+        }
+
+        function aplicarFiltros() {
+            const texto = el.texto.value.trim().toLowerCase();
+            const contrato = el.contrato.value;
+            const jornada = el.jornada.value;
+            const zona = el.zona.value;
+            const minPlazas = Number(el.plazas.value || 0);
+
+            estado.filtradas = estado.todasLasOfertas.filter((oferta) => {
+                const det = oferta.detalles || {};
+                const plazas = Number(det.numero_de_plazas_a_cubrir ?? 0);
+
+                if (minPlazas > 0 && plazas < minPlazas) return false;
+                if (contrato !== 'todas' && det.tipo_de_contrato !== contrato) return false;
+                if (jornada !== 'todas' && det.jornada_laboral !== jornada) return false;
+                if (zona !== 'todas' && det.zona !== zona) return false;
+
+                if (texto) {
+                    const hayTexto = [
+                        oferta.titulo,
+                        oferta.referencia,
+                        oferta.descripcion,
+                        det.puesto,
+                        det.tipo_de_contrato,
+                        det.jornada_laboral,
+                        det.horario,
+                        det.zona,
+                        det.ultima_modificacion,
+                    ]
+                        .filter(Boolean)
+                        .join(' ')
+                        .toLowerCase()
+                        .includes(texto);
+
+                    if (!hayTexto) return false;
+                }
+
+                return true;
+            });
+
+            renderizarOfertas(estado.filtradas);
+        }
+
+        function crearElementoTexto(tag, texto, className = '') {
+            const nodo = document.createElement(tag);
+            if (className) nodo.className = className;
+            nodo.textContent = texto;
+            return nodo;
+        }
+
+        function renderizarOfertas(lista) {
+            el.contador.textContent = `Mostrando ${lista.length} de ${estado.todasLasOfertas.length} ofertas`;
+            el.contenedor.innerHTML = '';
+
+            if (lista.length === 0) {
+                el.contenedor.appendChild(
+                    crearElementoTexto('p', 'No hay ofertas que coincidan con los filtros.')
+                );
+                return;
+            }
+
+            const fragmento = document.createDocumentFragment();
+
+            for (const oferta of lista) {
+                const det = oferta.detalles || {};
+                const tarjeta = document.createElement('article');
+                tarjeta.className = 'tarjeta';
+
+                const cabecera = document.createElement('div');
+                cabecera.className = 'tarjeta-cabecera';
+                cabecera.appendChild(crearElementoTexto('h2', oferta.titulo || 'Sin título', 'titulo'));
+                cabecera.appendChild(
+                    crearElementoTexto('span', `REF ${oferta.referencia || '-'}`, 'ref')
+                );
+                tarjeta.appendChild(cabecera);
+
+                const meta = document.createElement('div');
+                meta.className = 'meta';
+                const datosMeta = [
+                    det.puesto ? `Puesto: ${det.puesto}` : null,
+                    det.numero_de_plazas_a_cubrir != null
+                        ? `Plazas: ${det.numero_de_plazas_a_cubrir}`
+                        : null,
+                    det.tipo_de_contrato ? `Contrato: ${det.tipo_de_contrato}` : null,
+                    det.jornada_laboral ? `Jornada: ${det.jornada_laboral}` : null,
+                    det.horario ? `Horario: ${det.horario}` : null,
+                    det.zona ? `Zona: ${det.zona}` : null,
+                    det.ultima_modificacion ? `Actualizada: ${det.ultima_modificacion}` : null,
+                ].filter(Boolean);
+
+                for (const item of datosMeta) {
+                    meta.appendChild(crearElementoTexto('span', item));
+                }
+                tarjeta.appendChild(meta);
+
+                tarjeta.appendChild(
+                    crearElementoTexto('div', oferta.descripcion || '', 'descripcion')
+                );
+
+                fragmento.appendChild(tarjeta);
+            }
+
+            el.contenedor.appendChild(fragmento);
+        }
+
+        function cargarDatos(datos) {
+            if (!Array.isArray(datos)) {
+                mostrarAviso('El JSON no contiene un array de ofertas válido.');
+                return;
+            }
+            mostrarAviso('');
+            estado.todasLasOfertas = datos;
+            actualizarOpcionesFiltros(datos);
+            aplicarFiltros();
+        }
+
+        async function cargarOfertasPorDefecto() {
+            try {
+                const res = await fetch('./ofertas.json', { cache: 'no-store' });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const datos = await res.json();
+                cargarDatos(datos);
+            } catch (err) {
+                mostrarAviso(
+                    'No se pudo cargar ./ofertas.json automáticamente (si abres el archivo en local con file://, usa el botón "Cargar ofertas.json" o abre la carpeta con un servidor HTTP).'
+                );
+                el.contador.textContent = '0 ofertas cargadas';
+            }
+        }
+
+        el.inputArchivo.addEventListener('change', async (e) => {
+            const archivo = e.target.files?.[0];
+            if (!archivo) return;
+            try {
+                const texto = await archivo.text();
+                cargarDatos(JSON.parse(texto));
+            } catch {
+                mostrarAviso('Error al leer o parsear el archivo JSON seleccionado.');
+            }
+        });
+
+        el.btnLimpiar.addEventListener('click', () => {
+            el.texto.value = '';
+            el.contrato.value = 'todas';
+            el.jornada.value = 'todas';
+            el.zona.value = 'todas';
+            el.plazas.value = '0';
+            aplicarFiltros();
+        });
+
+        for (const control of [el.texto, el.contrato, el.jornada, el.zona, el.plazas]) {
+            control.addEventListener('input', aplicarFiltros);
+            control.addEventListener('change', aplicarFiltros);
+        }
+
+        cargarOfertasPorDefecto();
+    </script>
+</body>
+</html>
