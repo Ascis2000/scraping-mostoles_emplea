@@ -1,5 +1,5 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "5/12/2026, 1:03:56",
+  "actualizado": "5/12/2026, 1:13:36",
   "total": 59,
   "ofertas": [
     {
