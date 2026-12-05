@@ -250,7 +250,6 @@
         <main id="contenedorOfertas" class="grid-ofertas"></main>
     </div>
 
-    <script src="./ofertas.json"></script>
     <script>
         const estado = {
             todasLasOfertas: [],
@@ -477,12 +476,21 @@
             control.addEventListener('change', aplicarFiltros);
         }
 
-        if (window.DATOS_EMPLEO) {
-            cargarPayload(window.DATOS_EMPLEO);
-        } else {
-            el.subtitulo.textContent = 'Sin datos automáticos';
-            mostrarAviso('No se encontró ofertas.js. Puedes cargarlo manualmente con el botón superior.');
+        async function cargarDesdeServidor() {
+            try {
+                const res = await fetch(`./ofertas.json?t=${Date.now()}`, { cache: 'no-store' });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                cargarPayload(data);
+            } catch {
+                el.subtitulo.textContent = 'Sin carga automática';
+                mostrarAviso(
+                    'No se pudo leer ofertas.json automáticamente. Si abres el archivo en local, usa el botón "Cargar archivo JS / JSON".'
+                );
+            }
         }
+
+        cargarDesdeServidor();
     </script>
 </body>
 </html>
