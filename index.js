@@ -142,7 +142,7 @@ async function obtenerOfertas() {
             ofertas,
         };
 
-        const rutaSalidaJs = path.join(__dirname, 'ofertas.js');
+        const rutaSalidaJs = path.join(__dirname, 'ofertas.json');
         const contenidoJs = `window.DATOS_EMPLEO = ${JSON.stringify(payload, null, 2)};\n`;
         await fs.writeFile(rutaSalidaJs, contenidoJs, 'utf8');
 
