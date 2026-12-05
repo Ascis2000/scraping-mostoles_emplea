@@ -30,11 +30,50 @@ function parsearValorDetalle(clave, valor) {
     return valor;
 }
 
+function filtrarOfertas(ofertas, criterios = {}) {
+    const texto = (criterios.texto || '').trim().toLowerCase();
+    const contrato = (criterios.contrato || 'todas').trim();
+    const jornada = (criterios.jornada || 'todas').trim();
+    const zona = (criterios.zona || 'todas').trim();
+    const minPlazas = Number(criterios.minPlazas || 0);
+
+    return ofertas.filter((oferta) => {
+        const det = oferta.detalles || {};
+        const plazas = Number(det.numero_de_plazas_a_cubrir ?? 0);
+
+        if (minPlazas > 0 && plazas < minPlazas) return false;
+        if (contrato !== 'todas' && det.tipo_de_contrato !== contrato) return false;
+        if (jornada !== 'todas' && det.jornada_laboral !== jornada) return false;
+        if (zona !== 'todas' && det.zona !== zona) return false;
+
+        if (texto) {
+            const hayTexto = [
+                oferta.titulo,
+                oferta.referencia,
+                oferta.descripcion,
+                det.puesto,
+                det.tipo_de_contrato,
+                det.jornada_laboral,
+                det.horario,
+                det.zona,
+                det.ultima_modificacion,
+            ]
+                .filter(Boolean)
+                .join(' ')
+                .toLowerCase()
+                .includes(texto);
+
+            if (!hayTexto) return false;
+        }
+
+        return true;
+    });
+}
+
 async function obtenerOfertas() {
     try {
-        // 1. Petición HTTP con cabeceras y timeout
         const respuesta = await axios.get(URL, {
-            timeout: 10000,
+            timeout: 15000,
             headers: {
                 'User-Agent':
                     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
@@ -42,25 +81,19 @@ async function obtenerOfertas() {
             },
         });
 
-        // 2. Cargar HTML
         const $ = cheerio.load(respuesta.data);
-
-        // 3. Seleccionar tarjetas
         const tarjetas = $('.grid-cards-item');
 
         console.log('Ofertas encontradas:', tarjetas.length);
 
-        // 4. Array donde almacenaremos las ofertas
         const ofertas = [];
 
-        // 5. Recorrer todas las tarjetas
         tarjetas.each((i, elemento) => {
             const tarjeta = $(elemento);
 
             const enlace = tarjeta.find('a[href]').first().attr('href') || '';
             const urlOferta = enlace ? new URL(enlace, URL).href : null;
 
-            // 6. Crear objeto de oferta
             const oferta = {
                 titulo: tarjeta.find('.card-oferta--title').text().trim(),
                 referencia: tarjeta
@@ -75,7 +108,6 @@ async function obtenerOfertas() {
                 detalles: {},
             };
 
-            // 7. Extraer campos adicionales
             tarjeta.find('.card-oferta--body-content strong').each((j, el) => {
                 const etiquetaRaw = $(el).text().replace(/:\s*$/, '').trim();
                 if (!etiquetaRaw) return;
@@ -95,30 +127,38 @@ async function obtenerOfertas() {
                 }
             });
 
-            // 8. Añadir oferta al array
             ofertas.push(oferta);
         });
 
-        // 9. Guardar JSON y mostrar resultados
-        const rutaSalida = path.join(__dirname, 'ofertas.json');
-        await fs.writeFile(rutaSalida, JSON.stringify(ofertas, null, 4), 'utf8');
-
-        console.log('\nTotal de ofertas extraídas:', ofertas.length);
-        console.log('Archivo guardado en:', rutaSalida);
-
-        if (ofertas.length > 0) {
-            console.log('\nPRIMERA OFERTA:');
-            console.log(JSON.stringify(ofertas[0], null, 4));
-
-            console.log('\nÚLTIMA OFERTA:');
-            console.log(JSON.stringify(ofertas[ofertas.length - 1], null, 4));
+        if (ofertas.length === 0) {
+            throw new Error('No se encontraron ofertas; no se sobrescribe ofertas.js');
         }
+
+        const payload = {
+            actualizado: new Date().toLocaleString('es-ES', {
+                timeZone: 'Europe/Madrid',
+            }),
+            total: ofertas.length,
+            ofertas,
+        };
+
+        const rutaSalidaJs = path.join(__dirname, 'ofertas.js');
+        const contenidoJs = `window.DATOS_EMPLEO = ${JSON.stringify(payload, null, 2)};\n`;
+        await fs.writeFile(rutaSalidaJs, contenidoJs, 'utf8');
+
+        console.log('Total de ofertas extraídas:', ofertas.length);
+        console.log('Archivo generado:', rutaSalidaJs);
 
         return ofertas;
     } catch (error) {
         console.error('Error:', error.message);
+        process.exitCode = 1;
         return [];
     }
 }
 
-obtenerOfertas();
+if (require.main === module) {
+    obtenerOfertas();
+}
+
+module.exports = { obtenerOfertas, filtrarOfertas };

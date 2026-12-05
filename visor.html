@@ -113,12 +113,6 @@
             cursor: pointer;
         }
 
-        button.primario {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: #fff;
-        }
-
         .btn-archivo input {
             display: none;
         }
@@ -203,7 +197,7 @@
 <body>
     <header>
         <h1>Visualizador de Ofertas — Móstoles Emplea</h1>
-        <p>Consulta y filtrado local sobre los datos extraídos en <code>ofertas.json</code></p>
+        <p id="subtituloActualizacion">Cargando datos...</p>
     </header>
 
     <div class="container">
@@ -243,12 +237,12 @@
         </section>
 
         <div class="acciones-barra">
-            <div id="contador" class="contador">Cargando ofertas...</div>
+            <div id="contador" class="contador">0 ofertas cargadas</div>
             <div class="botones">
                 <button id="btnLimpiar" type="button">Limpiar filtros</button>
                 <label class="btn-archivo">
-                    Cargar ofertas.json
-                    <input id="inputArchivo" type="file" accept=".json,application/json" />
+                    Cargar archivo JS / JSON
+                    <input id="inputArchivo" type="file" accept=".js,.json,application/json,text/javascript" />
                 </label>
             </div>
         </div>
@@ -256,6 +250,7 @@
         <main id="contenedorOfertas" class="grid-ofertas"></main>
     </div>
 
+    <script src="./ofertas.json"></script>
     <script>
         const estado = {
             todasLasOfertas: [],
@@ -263,6 +258,7 @@
         };
 
         const el = {
+            subtitulo: document.getElementById('subtituloActualizacion'),
             aviso: document.getElementById('aviso'),
             texto: document.getElementById('filtroTexto'),
             contrato: document.getElementById('filtroContrato'),
@@ -278,6 +274,46 @@
         function mostrarAviso(mensaje) {
             el.aviso.textContent = mensaje;
             el.aviso.style.display = mensaje ? 'block' : 'none';
+        }
+
+        function filtrarOfertas(ofertas, criterios = {}) {
+            const texto = (criterios.texto || '').trim().toLowerCase();
+            const contrato = (criterios.contrato || 'todas').trim();
+            const jornada = (criterios.jornada || 'todas').trim();
+            const zona = (criterios.zona || 'todas').trim();
+            const minPlazas = Number(criterios.minPlazas || 0);
+
+            return ofertas.filter((oferta) => {
+                const det = oferta.detalles || {};
+                const plazas = Number(det.numero_de_plazas_a_cubrir ?? 0);
+
+                if (minPlazas > 0 && plazas < minPlazas) return false;
+                if (contrato !== 'todas' && det.tipo_de_contrato !== contrato) return false;
+                if (jornada !== 'todas' && det.jornada_laboral !== jornada) return false;
+                if (zona !== 'todas' && det.zona !== zona) return false;
+
+                if (texto) {
+                    const hayTexto = [
+                        oferta.titulo,
+                        oferta.referencia,
+                        oferta.descripcion,
+                        det.puesto,
+                        det.tipo_de_contrato,
+                        det.jornada_laboral,
+                        det.horario,
+                        det.zona,
+                        det.ultima_modificacion,
+                    ]
+                        .filter(Boolean)
+                        .join(' ')
+                        .toLowerCase()
+                        .includes(texto);
+
+                    if (!hayTexto) return false;
+                }
+
+                return true;
+            });
         }
 
         function poblarSelectUnicos(selectEl, valores) {
@@ -315,42 +351,12 @@
         }
 
         function aplicarFiltros() {
-            const texto = el.texto.value.trim().toLowerCase();
-            const contrato = el.contrato.value;
-            const jornada = el.jornada.value;
-            const zona = el.zona.value;
-            const minPlazas = Number(el.plazas.value || 0);
-
-            estado.filtradas = estado.todasLasOfertas.filter((oferta) => {
-                const det = oferta.detalles || {};
-                const plazas = Number(det.numero_de_plazas_a_cubrir ?? 0);
-
-                if (minPlazas > 0 && plazas < minPlazas) return false;
-                if (contrato !== 'todas' && det.tipo_de_contrato !== contrato) return false;
-                if (jornada !== 'todas' && det.jornada_laboral !== jornada) return false;
-                if (zona !== 'todas' && det.zona !== zona) return false;
-
-                if (texto) {
-                    const hayTexto = [
-                        oferta.titulo,
-                        oferta.referencia,
-                        oferta.descripcion,
-                        det.puesto,
-                        det.tipo_de_contrato,
-                        det.jornada_laboral,
-                        det.horario,
-                        det.zona,
-                        det.ultima_modificacion,
-                    ]
-                        .filter(Boolean)
-                        .join(' ')
-                        .toLowerCase()
-                        .includes(texto);
-
-                    if (!hayTexto) return false;
-                }
-
-                return true;
+            estado.filtradas = filtrarOfertas(estado.todasLasOfertas, {
+                texto: el.texto.value,
+                contrato: el.contrato.value,
+                jornada: el.jornada.value,
+                zona: el.zona.value,
+                minPlazas: el.plazas.value,
             });
 
             renderizarOfertas(estado.filtradas);
@@ -418,29 +424,32 @@
             el.contenedor.appendChild(fragmento);
         }
 
-        function cargarDatos(datos) {
-            if (!Array.isArray(datos)) {
-                mostrarAviso('El JSON no contiene un array de ofertas válido.');
+        function cargarPayload(payload) {
+            const lista = Array.isArray(payload)
+                ? payload
+                : Array.isArray(payload?.ofertas)
+                  ? payload.ofertas
+                  : null;
+
+            if (!lista) {
+                mostrarAviso('El archivo cargado no contiene un listado válido de ofertas.');
                 return;
             }
+
             mostrarAviso('');
-            estado.todasLasOfertas = datos;
-            actualizarOpcionesFiltros(datos);
+            const fecha = payload?.actualizado ? `Última actualización: ${payload.actualizado}` : 'Datos cargados';
+            el.subtitulo.textContent = fecha;
+            estado.todasLasOfertas = lista;
+            actualizarOpcionesFiltros(lista);
             aplicarFiltros();
         }
 
-        async function cargarOfertasPorDefecto() {
-            try {
-                const res = await fetch('./ofertas.json', { cache: 'no-store' });
-                if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                const datos = await res.json();
-                cargarDatos(datos);
-            } catch (err) {
-                mostrarAviso(
-                    'No se pudo cargar ./ofertas.json automáticamente (si abres el archivo en local con file://, usa el botón "Cargar ofertas.json" o abre la carpeta con un servidor HTTP).'
-                );
-                el.contador.textContent = '0 ofertas cargadas';
-            }
+        function parsearContenidoArchivo(texto) {
+            const limpio = texto
+                .trim()
+                .replace(/^window\.DATOS_EMPLEO\s*=\s*/i, '')
+                .replace(/;\s*$/, '');
+            return JSON.parse(limpio);
         }
 
         el.inputArchivo.addEventListener('change', async (e) => {
@@ -448,9 +457,9 @@
             if (!archivo) return;
             try {
                 const texto = await archivo.text();
-                cargarDatos(JSON.parse(texto));
+                cargarPayload(parsearContenidoArchivo(texto));
             } catch {
-                mostrarAviso('Error al leer o parsear el archivo JSON seleccionado.');
+                mostrarAviso('No se pudo leer o interpretar el archivo seleccionado.');
             }
         });
 
@@ -468,7 +477,12 @@
             control.addEventListener('change', aplicarFiltros);
         }
 
-        cargarOfertasPorDefecto();
+        if (window.DATOS_EMPLEO) {
+            cargarPayload(window.DATOS_EMPLEO);
+        } else {
+            el.subtitulo.textContent = 'Sin datos automáticos';
+            mostrarAviso('No se encontró ofertas.js. Puedes cargarlo manualmente con el botón superior.');
+        }
     </script>
 </body>
 </html>
