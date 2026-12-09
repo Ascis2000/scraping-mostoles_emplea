@@ -1,19 +1,27 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "8/12/2026, 21:03:41",
+  "actualizado": "10/12/2026, 0:08:01",
   "total": 59,
   "ofertas": [
     {
-      "titulo": "AUXILIAR ADMINISTRATIVO/A",
-      "referencia": "4123",
-      "descripcion": "Se precisa auxiliar administrativo/a:\n\nFunciones:\n- Albaranes, etiquetas, facturas.\n- Certificaciones normas ISO.\n\nRequisitos:\n- Formación mínima ESO o equivalente.\n- Experiencia mínima de 6 meses.\n- Manejo ofimática a nivel usuario/a.\n- Valorable conocimientos en certificaciones ISO.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario 07:00 horas a 15:00 horas.\n- Formación a cargo de la empresa.\n\nLugar de trabajo: Alcorcón.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4123.",
+      "titulo": "DOCENTE PARA IMPARTIR LA FORMACIÓN DEL CERTIFICADO PROFESIONAL(CP) GESTIÓN CONTABLE, FINANCIERA Y FISCAL (ADG_C_005_5B )",
+      "referencia": "4125",
+      "descripcion": "Se precisa Docente para impartir la formación del Certificado Profesional (CP) GESTIÓN CONTABLE, FINANCIERA Y FISCAL (ADG_C_005_5B ) dirigido a trabajadores prioritariamente desempleados. \n\nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO.\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n Diligencia del certificado profesional al que se opta o en su defecto la acreditación del certificado por el que ha sido sustituido.\n Experiencia docente en la impartición del CP completo (presencial o virtual) incluyendo la gestión y tutorización del Módulo de Formación en la Empresa (MFE). \nEXPERIENCIA DOCENTE. \n\nCriterios de valoración\n Solo se considerará la experiencia en la impartición de certificados profesionales que cumplan con las siguientes condiciones: Estar integrados dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de certificados profesionales al equivalente regulado por la normativa anterior al que se opta (RD 34/2008). \nTIPO DE CONTRATO\n PRIORITARIAMENTE MERCANTIL. \n\nIMPRESCINDIBLE ADJUNTAR\n• Vida laboral actualizada del mes en curso\n• CV actualizado con códigos de la acción formativa a partir de la programación 2018 (ejemplo FDA/18/0000).\n• Diligencia del certificado profesional al que se opta o en su defecto la acreditación del certificado por el que ha sido sustituido.\n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\nLas personas interesadas:\n\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación.\nComprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \n\nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\n\nRef. 4125 adjuntar toda la documentación por correo electrónico agenciadecolocacion@mostolesdesarrollo.es",
       "url": null,
       "detalles": {
-        "puesto": "Otros empleados administrativos sin tareas de atención al público",
+        "puesto": "",
         "numero_de_plazas_a_cubrir": 1,
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "04-12-2026"
+        "ultima_modificacion": "09-12-2026"
+      }
+    },
+    {
+      "titulo": "DOCENTE PARA IMPARTIR LA FORMACIÓN DEL CERTIFICADO PROFESIONAL(CP) ATENCIÓN SANITARIA A MÚLTIPLES VÍCTIMAS Y CATÁSTROFES (SANT0108)",
+      "referencia": "4124",
+      "descripcion": "Se precisa Docente para impartir la formación del Certificado Profesional (CP) ATENCIÓN SANITARIA A MÚLTIPLES VÍCTIMAS Y CATÁSTROFES (SANT0108) a trabajadores prioritariamente desempleados. \n\nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO. Móstoles\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n Diligencia de acreditación al CP que se opta.\n Experiencia docente en la impartición del CP completo (presencial o virtual) incluyendo la gestión y tutorización del Módulo de Formación en la Empresa (MFE). \n\nEXPERIENCIA DOCENTE. Criterios de valoración\n Solo se considerará la experiencia en la impartición de certificados profesionales que cumplan con las siguientes condiciones: Estar integrados dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de certificados profesionales de la misma acción formativa.\nTIPO DE CONTRATO\n PRIORITARIAMENTE MERCANTIL\nIMPRESCINDIBLE ADJUNTAR\n• Vida laboral actualizada del mes en curso\n• CV actualizado con códigos de la acción formativa a partir de la programación 2018 (ejemplo FDA/18/0000). \n• Diligencia de acreditación.\n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\nLas personas interesadas:\n\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación\nComprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \n\nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\n\nRef. 4124 adjuntar toda la documentación por correo electrónico agenciadecolocacion@mostolesdesarrollo.es",
+      "url": null,
+      "detalles": {
+        "puesto": "",
+        "numero_de_plazas_a_cubrir": 1,
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -301,7 +309,7 @@ window.DATOS_EMPLEO = {
         "puesto": "PINCHES DE COCINA",
         "numero_de_plazas_a_cubrir": 10,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "04-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -328,7 +336,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Limpiadores de vehículos",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "04-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -386,7 +394,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "02-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -514,21 +522,6 @@ window.DATOS_EMPLEO = {
       }
     },
     {
-      "titulo": "TÉCNICO/A INSTALACIONES EQUIPAMIENTO AUDIOVISUAL",
-      "referencia": "4062",
-      "descripcion": "Se precisa técnico/a de instalaciones para equipamiento audiovisual:\n\nFunciones:\n- Montaje de equipos audiovisuales en grandes empresas.\n\nRequisitos:\n- Grado medio/superior en electrónica, informática, o similar.\n- Carnet de conducir clase B.\n- Nivel de inglés A1.\n- Disponibilidad para viajar.\n\nSe ofrece:\n- Estabilidad laboral, contrato indefinido a jornada completa.\n- Jornada de lunes a viernes.\n- Horario de 07:00 horas a 15:00 horas.\n- Complementos salarial en concepto de dietas por viajes.\n- Formación continua a cargo de la empresa.\n\nCentro de trabajo: Pozuelo de Alarcón.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4062.",
-      "url": null,
-      "detalles": {
-        "puesto": "Técnicos en grabación audiovisual, radiodifusión y telecomunicaciones",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "COMUNIDAD DE MADRID",
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "02-12-2026"
-      }
-    },
-    {
       "titulo": "PEONES/AS PARA LABORATORIO DE MATERIALES CONSTRUCCIÓN",
       "referencia": "4060",
       "descripcion": "Se precisa peón/a para laboratorio de materiales construcción:\n\nFunciones:\n- Recoger muestras de hormigones, aceros, etc para laboratorio de control de calidad en materiales de construcción y estudios geotécnicos en Móstoles.\n\nRequisitos:\n- Imprescindible permiso de conducir clase B. \n- Valorable curso de PRL 20 horas en el sector de la construcción.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario de 08:00 horas a 14:00 horas y de 16:00 horas a 18:00 horas.\n\nLugar de trabajo: Móstoles y Comunidad de Madrid.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4060.",
@@ -553,7 +546,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 2,
         "zona": "MOSTOLES",
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "02-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -580,7 +573,7 @@ window.DATOS_EMPLEO = {
         "puesto": "RECEPCIONISTAS-TELEFONISTAS EN OFICINAS, EN GENERAL",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "26-11-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -610,7 +603,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "04-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
@@ -670,7 +663,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "09-12-2026"
       }
     },
     {
