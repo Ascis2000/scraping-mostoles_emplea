@@ -481,7 +481,8 @@
             try {
                 const res = await fetch(`./ofertas.json?t=${Date.now()}`, { cache: 'no-store' });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                const data = await res.json();
+                const texto = await res.text();
+                const data = parsearContenidoArchivo(texto);
                 cargarPayload(data);
             } catch {
                 el.subtitulo.textContent = 'Sin carga automática';
