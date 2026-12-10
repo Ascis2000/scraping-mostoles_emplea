@@ -1,7 +1,29 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "10/12/2026, 0:08:01",
-  "total": 59,
+  "actualizado": "10/12/2026, 14:23:10",
+  "total": 61,
   "ofertas": [
+    {
+      "titulo": "DOCENTE MÓDULO DE INGLÉS PROFESIONAL (GM) CON CÓDIGO 156, INCLUIDO EN EL GRADO C  (ADG_C_001_4B)",
+      "referencia": "4128",
+      "descripcion": "Se precisa docente para impartir MÓDULO DE INGLÉS PROFESIONAL (GM) con código 156, incluido en el Grado C (ADG_C_001_4B) Actividades Administrativas de Recepción y Relación con el Cliente.\nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO. Móstoles\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n Diligencia de acreditación del Módulo Profesional al que se opta expedida por la Administración competente o la resolución favorable del registro de formadores con la acreditación para la impartición del módulo profesional para el que se solicita la inclusión.\n Experiencia docente previa en la impartición de al menos un módulo de Inglés profesional igual al que se presenta.\n\nEXPERIENCIA DOCENTE. Criterios de valoración\n Solo se considerará la experiencia en la impartición módulos de Ingles profesional que cumplan con las siguientes condiciones: Estar integrado dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de módulos de inglés profesional impartidos al equivalente, regulado por la normativa anterior al que se opta (RD 34/2008). \n\nTIPO DE CONTRATO\n PRIORITARTIAMENTE MERCANTIL\nIMPRESCINDIBLE ADJUNTAR\n• Vida laboral actualizada del mes en curso\n• CV actualizado detallando la formación impartida relacionada con Módulo de Ingles profesional.\n• Diligencia de acreditación o documentación que demuestre cumplir con los requisitos exigidos para poder impartir dicha formación. \n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación. Comprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\nRef. 4128 adjuntar toda la documentación por correo electrónico agenciadecolocacion@mostolesdesarrollo.es",
+      "url": null,
+      "detalles": {
+        "puesto": "",
+        "numero_de_plazas_a_cubrir": 1,
+        "ultima_modificacion": "10-12-2026"
+      }
+    },
+    {
+      "titulo": "DOCENTE  PARA IMPARTIR MODULO PROFESIONAL DE PRIMEROS AUXILIOS (MF0272_2)",
+      "referencia": "4127",
+      "descripcion": "Se precisa docente para impartir la formación del módulo profesional de Primeros auxilios (MF0272_2) incluido en el Grado C AFDA0311. \nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO. Móstoles\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n\n Diligencia de acreditación expedida por la Administración competente o resolución favorable del Registro de Formadores de la Comunidad de Madrid para la impartición del módulo MF0272_2 (o acreditar documentalmente el cumplimiento de los requisitos del RD 1076/2012 y RD 659/2023: 1 año de experiencia profesional en primeros auxilios/urgencias y competencia docente acreditada).\n\nEXPERIENCIA DOCENTE. Criterios de valoración\n\n Solo se considerará la experiencia en la impartición de módulos profesionales\nque cumplan con las siguientes condiciones: Estar integrados dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de módulos profesionales iguales al que se opta. \n\nTIPO DE CONTRATO\n\n PRIORITARTIAMENTE MERCANTIL\n\nIMPRESCINDIBLE ADJUNTAR\n\n• Vida laboral actualizada del mes en curso\n• CV actualizado detallando la formación impartida.\n• Diligencia de acreditación o documentación que demuestre cumplir con los requisitos exigidos para poder impartir dicha formación. \n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación. Comprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\n\nRef. 4126 adjuntar toda la documentación por correo electrónico agenciadecolocacion@mostolesdesarrollo.es",
+      "url": null,
+      "detalles": {
+        "puesto": "Otros profesionales de la enseñanza",
+        "numero_de_plazas_a_cubrir": 1,
+        "ultima_modificacion": "10-12-2026"
+      }
+    },
     {
       "titulo": "DOCENTE PARA IMPARTIR LA FORMACIÓN DEL CERTIFICADO PROFESIONAL(CP) GESTIÓN CONTABLE, FINANCIERA Y FISCAL (ADG_C_005_5B )",
       "referencia": "4125",
@@ -146,6 +168,17 @@ window.DATOS_EMPLEO = {
       }
     },
     {
+      "titulo": "DOCENTE CP TÉCNICAS DE MANICURA Y PEDICURA (IMP_C_004_4B)",
+      "referencia": "4111",
+      "descripcion": "Se precisa Docente para impartir la formación del Certificado Profesional (CP) TÉCNICAS DE MANICURA Y PEDICURA (IMP_C_004_4B) a trabajadores prioritariamente desempleados. \nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO. Móstoles\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n Diligencia del certificado profesional al que se opta o en su defecto la acreditación del certificado por el que ha sido sustituido.\n Experiencia docente en la impartición del CP completo (presencial o virtual) incluyendo la gestión y tutorización del Módulo de Formación en la Empresa (MFE). \n\nEXPERIENCIA DOCENTE. Criterios de valoración\n\n Solo se considerará la experiencia en la impartición de certificados profesionales que cumplan con las siguientes condiciones: Estar integrados dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de certificados profesionales al equivalente regulado por la normativa anterior al que se opta (RD 34/2008). \n\nTIPO DE CONTRATO\n\n PRIORITARIAMENTE MERCANTIL. \n\nIMPRESCINDIBLE ADJUNTAR\n\n• Vida laboral actualizada del mes en curso\n• CV actualizado con códigos de la acción formativa a partir de la programación 2018 (ejemplo FDA/18/0000).\n• Diligencia del certificado profesional al que se opta o en su defecto la acreditación del certificado por el que ha sido sustituido.\n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\nLas personas interesadas:\n\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación.\nComprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \n\nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\n\nRef. 4111 adjuntar toda la documentación por correo electrónico agenciadecolocacion@mostolesdesarrollo.es",
+      "url": null,
+      "detalles": {
+        "puesto": "Otros profesionales de la enseñanza",
+        "numero_de_plazas_a_cubrir": 1,
+        "ultima_modificacion": "10-12-2026"
+      }
+    },
+    {
       "titulo": "DOCENTE CP ATENCIÓN SOCIOSANITARIA A PERSONAS DEPENDIENTES EN INSTITUCIONES SOCIALES (SSCS0208)",
       "referencia": "4110",
       "descripcion": "Se precisa Docente para impartir la formación del Certificado Profesional (CP) ATENCIÓN SOCIOSANITARIA A PERSONAS DEPENDIENTES EN INSTITUCIONES SOCIALES (SSCS0208) a trabajadores prioritariamente desempleados. \n\nCENTRO DE FORMACIÓN MUNICIPAL MÓSTOLES DESARROLLO. Móstoles\n\nREQUISITOS DE OBLIGADO CUMPLIMIENTO:\n Alta en RETA_ Régimen Especial de Trabajadores Autónomos, con una antigüedad mínima de seis meses, durante los dos últimos años a la firma del contrato.\n Diligencia de acreditación al CP que se opta.\n Experiencia docente en la impartición del CP completo (presencial o virtual) incluyendo la gestión y tutorización del Módulo de Formación en la Empresa (MFE). \n\nEXPERIENCIA DOCENTE. Criterios de valoración\n Solo se considerará la experiencia en la impartición de certificados profesionales que cumplan con las siguientes condiciones: Estar integrados dentro de programas de formación para el empleo en el ámbito laboral. Haberse gestionado por entidades de formación debidamente acreditadas y/o inscritas para tal fin. Haberse impartido al amparo de la correspondiente subvención y/o autorización del Organismo competente (en el caso de certificados profesionales a iniciativa privada)\n Se deberá consignar el código otorgado en la subvención de la acción formativa y solo serán códigos puntuables a partir de la programación 2018 (ejemplo FDA/18/0000).\n Se valorará el número total de certificados profesionales de la misma acción formativa.\n\nTIPO DE CONTRATO\n PRIORITARIAMENTE MERCANTIL\n\nIMPRESCINDIBLE ADJUNTAR\n• Vida laboral actualizada del mes en curso\n• CV actualizado con códigos de la acción formativa a partir de la programación 2018 (ejemplo FDA/18/0000). \n• Diligencia de acreditación.\n• Contratos que demuestren la experiencia docente indicada y/o un certificado de funciones emitido por el centro de formación.\nLas personas interesadas:\n\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia de colocación\nComprobar que se reúnen las condiciones exigidas para el puesto para aplicar en esta oferta. \n\nPlazo de presentación: Siete días naturales a partir de la publicación siempre que haya candidaturas. En caso contrario se alargará el plazo.\n\nRef. 4110 adjuntar toda la documentación por correo electrónico agenciacolocacion@mostolesdesarrollo.es",
@@ -282,7 +315,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -309,22 +342,7 @@ window.DATOS_EMPLEO = {
         "puesto": "PINCHES DE COCINA",
         "numero_de_plazas_a_cubrir": 10,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "09-12-2026"
-      }
-    },
-    {
-      "titulo": "PSICOLOGO/A GENERAL SANITARIO",
-      "referencia": "4093",
-      "descripcion": "Se precisa psicólogo/a sanitario. \n\nFunciones:\n- Realizar los tratamientos psicoterapéuticos, tanto individuales como de grupo a todas las personas usuarias.\n- Seguimiento y evaluación de la aplicación del tratamiento que se realice.\n- Participar con el equipo multidisciplinar en la elaboración de las valoraciones psicológicas y en la atención que precisen las personas usuarias.\n- Participar en la ejecución de actividades el programa de estimulación cognitiva.\n- Fomentar la integración y participación de las personas usuarias en la vida del centro y en el entorno.\n- Formar al personal de atención directa dentro del ámbito de su titulación y competencia profesional.\n- Comunicar a dirección, cualquier riesgo/oportunidad de mejora detectado en el proceso desarrollado.\n- Actuar de manera consecuente con el SGC instaurado en el centro y seguir las normas y procedimientos definidos por el mismo en el ejercicio profesional. \n- En general todas aquellas actividades no especificadas anteriormente que le sean pedidas y que tengan relación con lo anterior y/o con su titulación y competencia profesional.\n\nRequisitos:\n- Imprescindible titulación en Psicología General Sanitaria o habilitación sanitaria.\n- Imprescindible estar colegiado/a y al corriente de pago en el Colegio Oficial de la Psicología de Madrid. \n- Disponibilidad de incorporación inmediata.\n- Valorable experiencia profesional con personas mayores.\n\nSe ofrece: \n- Contrato indefinido a jornada completa. \n- Horario de lunes a viernes, de 10:00 a 19:00h con una guardia mensual de fin de semana de 4 horas, compensada con un día libre.\n- Seguro médico privado.\n- Incorporación a un equipo multidisciplinar.\n\nLugar de trabajo: Sevilla la Nueva\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4093.",
-      "url": null,
-      "detalles": {
-        "puesto": "PSICÓLOGOS CLÍNICOS",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "MADRID CAPITAL Y ZONA SUR",
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -336,7 +354,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Limpiadores de vehículos",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "09-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -351,7 +369,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO FIJO DISCONTINUO JORNADA PARCIAL",
         "jornada_laboral": "TIEMPO PARCIAL",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "30-11-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -381,7 +399,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "FINES DE SEMANA",
-        "ultima_modificacion": "02-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -419,7 +437,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Profesores de enseñanza primaria",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO PARCIAL",
-        "ultima_modificacion": "02-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -505,7 +523,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -588,7 +606,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "30-11-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -663,7 +681,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "09-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -706,7 +724,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "04-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
@@ -735,7 +753,7 @@ window.DATOS_EMPLEO = {
         "zona": "COMUNIDAD DE MADRID",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "10-12-2026"
       }
     },
     {
