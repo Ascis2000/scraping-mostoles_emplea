@@ -1,7 +1,36 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "14/12/2026, 0:30:50",
-  "total": 42,
+  "actualizado": "15/12/2026, 5:34:37",
+  "total": 43,
   "ofertas": [
+    {
+      "titulo": "DEPENDIENTE/A PARA TIENDA DE TÉ",
+      "referencia": "4133",
+      "descripcion": "Se precisa dependiente/a para tienda de té de especialidad. \n\nFunciones:\n- Atención de público\n- Asesoramiento sobre artículos de té/café. \n- Apertura, cierre y mantenimiento de tienda.\n- Control de stock y reposición.\n- Preparación de té y café para llevar. \n\nRequisitos:\n- Formación mínima ESO. \n- Imprescindible contar con experiencia de atención al cliente.\n- Valorable conocimientos sobre diferentes tés.\n- Valorable residir en Móstoles.\n\nse ofrece: \n- Contrato indefinido a tiempo parcial con conversión a tiempo completo.\n- Jornada de lunes a sábado.\n- Horario de 10:00h a 13:30h y de 17:00h a 20:00h.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4133.",
+      "url": null,
+      "detalles": {
+        "puesto": "Vendedores en tiendas y almacenes",
+        "numero_de_plazas_a_cubrir": 1,
+        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO PARCIAL",
+        "jornada_laboral": "TIEMPO COMPLETO",
+        "horario": "MAÑANA Y TARDE",
+        "ultima_modificacion": "14-12-2026"
+      }
+    },
+    {
+      "titulo": "TECNICO/A SUP. EN PREVENCION DE RIESGOS LABORALES",
+      "referencia": "4132",
+      "descripcion": "Se precisa técnico/a superior en prevención de riesgos laborales:\n\nFunciones:\n- Gestión y Coordinación (CAE): subida, seguimiento y validación de documentación en plataformas específicas de clientes.\n- Documentación técnica: redacción de Planes de Seguridad y Evaluaciones de Riesgos específicas para los montajes y revisiones de sistemas anticaídas.\n- Interlocución técnica: comunicación directa con los departamentos de PRL de los clientes para agilizar autorizaciones.\n- Planificación: coordinar los requisitos de acceso a plantas industriales y logísticas junto al equipo de operaciones\n\nRequisitos:\n- Formación: Técnico/a Superior en Prevención de Riesgos Laborales (PRL).\n- Experiencia: 2-3 años gestionando plataformas de CAE (muy valorable experiencia en sectores industriales).\n- Habilidades: persona metódica, autónoma, resolutiva y con gran capacidad para gestionar volumen documental.\n\nSe ofrece:\n- Contrato indefinido a jornada completa.\n- Jornada de lunes a viernes.\n- Horario de 08:00 horas a 16:00 horas.\n- Incorporación a un equipo técnico altamente especializado, dinámico y colaborativo.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es y aplicar en la oferta Ref.: 4132.",
+      "url": null,
+      "detalles": {
+        "puesto": "PROFESIONALES DE LA SALUD Y LA HIGIENE LABORAL Y AMBIENTAL",
+        "numero_de_plazas_a_cubrir": 1,
+        "zona": "INDIFERENTE",
+        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
+        "jornada_laboral": "TIEMPO COMPLETO",
+        "horario": "MAÑANA",
+        "ultima_modificacion": "14-12-2026"
+      }
+    },
     {
       "titulo": "TELEOPERADOR/A CON CERTIFICADO DE DISCAPACIDAD",
       "referencia": "4131",
@@ -42,7 +71,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "11-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -101,7 +130,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "11-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -116,7 +145,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "10-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -131,7 +160,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -155,7 +184,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Limpiadores de vehículos",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "10-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -365,7 +394,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 2,
         "zona": "MOSTOLES",
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "09-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -467,7 +496,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -482,22 +511,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "10-12-2026"
-      }
-    },
-    {
-      "titulo": "ABOGADO/A LABORALISTA-DIRECTOR/A DE RR. HH.-JEFE/A DE PERSONAL",
-      "referencia": "4022",
-      "descripcion": "Se precisa abogado/a laboralista.durector/a de RR. HH.-jefe/a de personal:\n\nFunciones:\n- Asesorar a la dirección y a los responsables de departamento en materia laboral.\n- Supervisar contratos, modificaciones contractuales, sanciones, despidos y otras actuaciones laborales.\n- Gestionar y resolver conflictos laborales e incidencias con empleados.\n- Supervisar el cumplimiento de la normativa laboral y de las obligaciones de la empresa.\n- Interpretar y aplicar convenios colectivos.\n- Coordinar la relación con la asesoría laboral externa, abogados y otros profesionales.\n- Preparar y revisar documentación laboral.\n- Representar a la empresa, cuando corresponda, ante organismos laborales y en procedimientos\n- Diseñar, implantar y supervisar las políticas y procedimientos de Recursos Humanos.\n- Coordinar y supervisar la gestión integral del personal de la empresa.\n- Participar en la planificación de necesidades de plantilla y organización de equipos.\n- Definir y mejorar procedimientos internos relacionados con Recursos Humanos.\n- Supervisar procesos de selección, contratación, incorporación y desvinculación.\n- Gestionar el desarrollo, evaluación y seguimiento de los empleados.\n- Coordinar planes de formación y desarrollo profesional.\n- Participar en la definición de políticas retributivas y beneficios sociales.\n\nRequisitos:\n- Licenciado/grado en Derecho.\n- Colegiado/a en el ICAM.\n- Experiencia mínima de 5 años en puesto similar.\n- Imprescindible carnet de conducir y vehículo propio.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario de 09:00 horas a 15:00 horas.\n\nLugar de trabajo: Griñón.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4022.",
-      "url": null,
-      "detalles": {
-        "puesto": "DIRECTORES DE DEPARTAMENTO DE RELACIONES LABORALES Y RECURSOS HUMANOS",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "ZONA SUR",
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA",
-        "ultima_modificacion": "27-11-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
@@ -525,7 +539,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "10-12-2026"
+        "ultima_modificacion": "14-12-2026"
       }
     },
     {
