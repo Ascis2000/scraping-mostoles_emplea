@@ -1,6 +1,6 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "17/12/2026, 15:53:56",
-  "total": 41,
+  "actualizado": "18/12/2026, 15:43:19",
+  "total": 39,
   "ofertas": [
     {
       "titulo": "OPERARIO/A DE VIVERO Y ATENCIÓN AL/LA CLIENTE/A",
@@ -14,7 +14,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "18-12-2026"
       }
     },
     {
@@ -33,9 +33,9 @@ window.DATOS_EMPLEO = {
       }
     },
     {
-      "titulo": "TÉCNICO/A CONTABLE/OFICIAL 1ª CON DISCAPACIDAD",
+      "titulo": "TÉCNICO/A CONTABLE/OFICIAL 1ª CON CERTIFICADO DE DISCAPACIDAD",
       "referencia": "4137",
-      "descripcion": "Se precisa técnico/a contable/oficial 1ª con discapacidad: \n\nFunciones: \n- Registro de asientos contables.\n- Conciliaciones bancarias.\n- Revisión de la contabilidad e impuestos.\n- Cierre contable mensual.\n- Verificación del cumplimiento de la normativa contable.\n- Uso de programas contables y herramientas ofimáticas.\n\nRequisitos: \n- Formación FP grado superior/ Licenciatura/ Grado en ADE, Económicas o equivalente.\n- Certificado de discapacidad igual o superior al 33%.\n- Experiencia mínima de un año en puesto similar.\n- Conocimientos técnicos: dominio sólido del Plan General Contable (PGC) Español, contabilidad general y normativa fiscal.\n- Herramientas informáticas: manejo intermedio/avanzado de Excel y experiencia previa trabajando con herramientas, SAGE y ERPs contables.\n- Competencias clave: capacidad para trabajar en equipo, actitud proactiva, alto sentido de la responsabilidad y una excelente gestión del tiempo para cumplir con los calendarios de cierre.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario de lunes a jueves de 08:30 horas a 17:30 horas y los viernes de 09:00 horas a 15:00 horas\n\nLugar de trabajo: Madrid capital - zona de Villaverde Alto-.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4137.",
+      "descripcion": "Se precisa técnico/a contable/oficial 1ª con certifcado de discapacidad: \n\nFunciones: \n- Registro de asientos contables.\n- Conciliaciones bancarias.\n- Revisión de la contabilidad e impuestos.\n- Cierre contable mensual.\n- Verificación del cumplimiento de la normativa contable.\n- Uso de programas contables y herramientas ofimáticas.\n\nRequisitos: \n- Formación FP grado superior/ Licenciatura/ Grado en ADE, Económicas o equivalente.\n- Certificado de discapacidad igual o superior al 33%.\n- Experiencia mínima de un año en puesto similar.\n- Conocimientos técnicos: dominio sólido del Plan General Contable (PGC) Español, contabilidad general y normativa fiscal.\n- Herramientas informáticas: manejo intermedio/avanzado de Excel y experiencia previa trabajando con herramientas, SAGE y ERPs contables.\n- Competencias clave: capacidad para trabajar en equipo, actitud proactiva, alto sentido de la responsabilidad y una excelente gestión del tiempo para cumplir con los calendarios de cierre.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario de lunes a jueves de 08:30 horas a 17:30 horas y los viernes de 09:00 horas a 15:00 horas\n\nLugar de trabajo: Madrid capital - zona de Villaverde Alto-.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4137.",
       "url": null,
       "detalles": {
         "puesto": "OPERADORES DE MÁQUINAS CONTABLES",
@@ -44,7 +44,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "18-12-2026"
       }
     },
     {
@@ -70,20 +70,6 @@ window.DATOS_EMPLEO = {
       }
     },
     {
-      "titulo": "DEPENDIENTE/A PARA TIENDA DE TÉ",
-      "referencia": "4133",
-      "descripcion": "Se precisa dependiente/a para tienda de té de especialidad. \n\nFunciones:\n- Atención de público\n- Asesoramiento sobre artículos de té/café. \n- Apertura, cierre y mantenimiento de tienda.\n- Control de stock y reposición.\n- Preparación de té y café para llevar. \n\nRequisitos:\n- Formación mínima ESO. \n- Imprescindible contar con experiencia de atención al cliente.\n- Valorable conocimientos sobre diferentes tés.\n- Valorable residir en Móstoles.\n\nse ofrece: \n- Contrato indefinido a tiempo parcial con conversión a tiempo completo.\n- Jornada de lunes a sábado.\n- Horario de 10:00h a 13:30h y de 17:00h a 20:00h.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4133.",
-      "url": null,
-      "detalles": {
-        "puesto": "Vendedores en tiendas y almacenes",
-        "numero_de_plazas_a_cubrir": 1,
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO PARCIAL",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "17-12-2026"
-      }
-    },
-    {
       "titulo": "TECNICO/A SUP. EN PREVENCION DE RIESGOS LABORALES",
       "referencia": "4132",
       "descripcion": "Se precisa técnico/a superior en prevención de riesgos laborales:\n\nFunciones:\n- Gestión y Coordinación (CAE): subida, seguimiento y validación de documentación en plataformas específicas de clientes.\n- Documentación técnica: redacción de Planes de Seguridad y Evaluaciones de Riesgos específicas para los montajes y revisiones de sistemas anticaídas.\n- Interlocución técnica: comunicación directa con los departamentos de PRL de los clientes para agilizar autorizaciones.\n- Planificación: coordinar los requisitos de acceso a plantas industriales y logísticas junto al equipo de operaciones\n\nRequisitos:\n- Formación: Técnico/a Superior en Prevención de Riesgos Laborales (PRL).\n- Experiencia: 2-3 años gestionando plataformas de CAE (muy valorable experiencia en sectores industriales).\n- Habilidades: persona metódica, autónoma, resolutiva y con gran capacidad para gestionar volumen documental.\n\nSe ofrece:\n- Contrato indefinido a jornada completa.\n- Jornada de lunes a viernes.\n- Horario de 08:00 horas a 16:00 horas.\n- Incorporación a un equipo técnico altamente especializado, dinámico y colaborativo.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es y aplicar en la oferta Ref.: 4132.",
@@ -95,7 +81,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "18-12-2026"
       }
     },
     {
@@ -352,21 +338,6 @@ window.DATOS_EMPLEO = {
       }
     },
     {
-      "titulo": "MOZO/A DE ALMACÉN-REPARTIDOR/A",
-      "referencia": "4066",
-      "descripcion": "Se precisa mozo/a de almacén-repartidor/a:\n\nFunciones:\n- Recepción de mercancía.\n- Almacenamiento y colocación.\n- Preparación de pedidos.\n- Carga y expedición.\n- Mantenimiento del orden y la seguridad.\n- Reparto puntual de mercancía en la Comunidad de Madrid.\n\nRequisitos:\n- Experiencia mínima de 2 años como mozo de almacén\n- Imprescindible carnet de conducir, clase B.\n- Carnet de carretillero/a -preferible máquina elevadora-.\n- Recomendable vehículo propio para llegar al centro de trabajo.\n\nSe ofrece:\n- Contrato temporal -6 meses- a tiempo completo, con opción real indefinido.\n- Jornada de lunes a viernes.\n- Horario de 08:00 horas a 14:00 horas y de 16:00 horas a 18:00 horas.\n\nLugar de trabajo: Fuenlabrada y puntualmente reparto por la Comunidad de Madrid.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4066.",
-      "url": null,
-      "detalles": {
-        "puesto": "MOZOS DE CARGA Y DESCARGA, ALMACÉN Y/O MERCADO DE ABASTOS",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "COMUNIDAD DE MADRID",
-        "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "16-12-2026"
-      }
-    },
-    {
       "titulo": "CONDUCTOR/A - REPARTIDOR/A CON PERMISO TIPO C + CAP",
       "referencia": "4065",
       "descripcion": "Se precisa conductor/a - repartidor/a con permiso tipo C + CAP:\n\nFunciones:\n- Conducir el vehículo de reparto cumpliendo con la ruta asignada para la entrega de los pedidos establecidos a la ruta.\n- Cargar todos los bultos debidamente identificados y correspondientes a su ruta de reparto.\n- Establecer la ruta más eficiente para la entrega de todos los pedidos en tiempo y en forma.\n- Velar por la integridad de los paquetes que maneja, hasta la entrega al cliente.\n- Mantener la cadena de frío en todo momento. El vehículo deberá estar a la temperatura adecuada de refrigeración antes de la carga de la mercancía en la empresa.\n- Devolver en perfectas condiciones a fábrica aquellos productos que no sean entregados o que sean recogidos del cliente por solicitud del departamento comercial.\n- Entregar en la empresa toda la documentación que justifica el reparto realizado, con la correspondiente conformidad de los clientes en cada una de las entregas.\n- Notificar a su responsable cualquier incidente y solicitar asistencia de ser necesario.\n- Mantener el vehículo en perfectas condiciones (higiene, niveles de gasolina, aceite y líquido refrigerante, etc)\n- Seguir y cumplir en todo momento las medidas de buenas prácticas de manipulación, protección y seguridad necesarias.\n\nRequisitos:\n- Imprescindible permiso de conducir tipo B, C y CAP.\n- Imprescindible 2 años de experiencia en puesto similar. \n\nSe ofrece:\n- Contrato temporal -6 meses- con posibilidad real de indefinido a tiempo parcial -30 horas/semana-.\n- Jornada de lunes a viernes.\n- Horario de 07:00 horas a 13:00 horas.\n\nLugar de trabajo: Comunidad de Madrid.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4065.",
@@ -391,7 +362,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "18-12-2026"
       }
     },
     {
