@@ -1,7 +1,21 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "20/12/2026, 15:06:30",
-  "total": 39,
+  "actualizado": "21/12/2026, 18:37:53",
+  "total": 37,
   "ofertas": [
+    {
+      "titulo": "TERAPEUTA OCUPACIONAL",
+      "referencia": "4140",
+      "descripcion": "Se precisa terapeuta ocupacional:\n\nFunciones:\n- Participar en el plan general de actividades del centro.\n- Realizar intervenciones propias de Terapia Ocupacional, como son el entrenamiento, mantenimiento y desarrollo de las actividades de la vida diaria básicas e instrumentales, el trabajo, la educación, el ocio y la participación social. \n- Rehabilitación/habilitación de las personas usuarias, la recuperación y/o mantenimiento de sus capacidades de relación con el entorno o de las actividades ocupacionales, así como la elaboración, adaptación y entrenamiento en el uso de órtesis, prótesis y productos de apoyo.\n- Participar en las áreas de ocio y tiempos libres de las personas usuarias del centro.\n- Participar junto con el resto del equipo multidisciplinar en las reuniones interdisciplinares para la evaluación y seguimiento del proceso recuperador o asistencial de las personas usuarias del centro.\n\nRequisitos:\n- Imprescindible Grado en Terapia Ocupacional y estar colegiado/a.\n- Contar con experiencia previa en el sector. \n\nSe ofrece: \n- Contrato indefinido a tiempo parcial. \n- Horario de lunes a viernes, de 11:00h a 19:00 h.\n\nLugar de trabajo: Sevilla la Nueva.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4140.",
+      "url": null,
+      "detalles": {
+        "puesto": "TERAPEUTAS OCUPACIONALES",
+        "numero_de_plazas_a_cubrir": 1,
+        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO PARCIAL",
+        "jornada_laboral": "TIEMPO PARCIAL",
+        "horario": "MAÑANA Y TARDE",
+        "ultima_modificacion": "21-12-2026"
+      }
+    },
     {
       "titulo": "OPERARIO/A DE VIVERO Y ATENCIÓN AL/LA CLIENTE/A",
       "referencia": "4139",
@@ -14,7 +28,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "18-12-2026"
+        "ultima_modificacion": "21-12-2026"
       }
     },
     {
@@ -124,7 +138,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "14-12-2026"
+        "ultima_modificacion": "21-12-2026"
       }
     },
     {
@@ -139,7 +153,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "14-12-2026"
+        "ultima_modificacion": "21-12-2026"
       }
     },
     {
@@ -182,18 +196,6 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 10,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "ultima_modificacion": "17-12-2026"
-      }
-    },
-    {
-      "titulo": "OPERARIO/A PARA LIMPIEZA DE MOTOS",
-      "referencia": "4092",
-      "descripcion": "Se precisa operario/a para limpieza de motos:\n\nFunciones:\n- Limpieza completa de motos de todas las marcas y tamaños.\n- Preparación de motos para exposición.\n- Otras funciones derivadas del día a día: traslado de motos a fotografía y secado.\n\nRequisitos:\n- Atención al detalle.\n\nSe ofrece:\n- Contrato indefinido a jornada completa.\n- Jornada de lunes a viernes.\n- Horario de 07:00 horas a 15:15 horas.\n- Seguro médico al 50% pagado por la empresa.\n- Beneficios de empresa y descuentos en nuestras motos, según condiciones.\n- Buen ambiente laboral con actividades de teambuilding y similar.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4092.",
-      "url": null,
-      "detalles": {
-        "puesto": "Limpiadores de vehículos",
-        "numero_de_plazas_a_cubrir": 1,
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "16-12-2026"
       }
     },
     {
@@ -276,7 +278,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Profesores de enseñanza primaria",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO PARCIAL",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "21-12-2026"
       }
     },
     {
@@ -292,21 +294,6 @@ window.DATOS_EMPLEO = {
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
         "ultima_modificacion": "30-11-2026"
-      }
-    },
-    {
-      "titulo": "JEFE/A DE CERRAJERÍA EN TALLER Y EN OBRA",
-      "referencia": "4080",
-      "descripcion": "Se precisa de jefe/a de cerrajería en taller y en obra:\n\nFunciones:\n- Supervisar y coordinar equipos en obra. \n- Controlar la ejecución, calidad y cumplimiento de plazos. \n- Colaborar con el jefe de obra de la edificación en la ejecución de la obra, planificación, control de plazos, pedidos...etc.\n- Gestionar materiales y asegurar el cumplimiento de la ejecución en base a los estándares de calidad asignados.\n\nRequisitos:\n- Experiencia mínima de 2 años en taller y obra en cerrajería en edificación residencial, pública o privada. \n- Formación en Prevención de Riesgos Laborales Nivel Básico 60 horas.\n- Especialización en cerrajería y en estructuras metálicas.\n- Carnet de conducir, clase B. \n- Capacidad de interpretación de planos.\n- Conocimientos avanzados en replanteo.\n- Capacidad de trabajo en equipo.\n- Disponibilidad para desplazamientos. \n- Profesional comprometido, con alta capacidad en la toma de decisiones, así como, con dotes de organización y planificación.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Horario de lunes a jueves de 08:00 horas a 18:00 horas -con descanso para desayuno y comida- y los viernes de 08:00 horas a 14:00 horas -con descanso para desayuno-.\n- Incorporación a una empresa sólida y en crecimiento.\n- Proyectos variados que impulsarán tu desarrollo profesional.\n- Buen ambiente de trabajo y equipo colaborativo.\n\nLugar de trabajo: Humanes de Madrid y Comunidad de Madrid.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 4080.",
-      "url": null,
-      "detalles": {
-        "puesto": "ENCARGADOS Y/O JEFES DE EQUIPOS DE TALLER DE MONTAJE DE ESTRUCTURAS METÁLICAS",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "INDIFERENTE",
-        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "jornada_laboral": "INDIFERENTE",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "16-12-2026"
       }
     },
     {
@@ -535,21 +522,6 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "ultima_modificacion": "10-12-2026"
-      }
-    },
-    {
-      "titulo": "PEONES/AS Y OFICIALES/AS PARA CERRAJERÍA Y SOLDADURA EN OBRA",
-      "referencia": "3868",
-      "descripcion": "Se precisan peones/as y oficiales/as de 3ª para cerrajería y soldadura en obra:\n\nFunciones:\n- Dar apoyo a los/as oficiales/as cerrajeros/as soldadores/as en la obra, en las diferentes tareas que se les asignen.\n\nRequisitos:\n- Formación mínima en ESO/Graduado Escolar para peones/as.\n- Formación mínima como cerrajero/a - soldador/a o experiencia mínima de 2 años como oficial oficial/a y mínima de un años para peones/as.\n- Carnet de conducir clase B.\n- Aconsejable vehículo propio para acceder al centro de trabajo.\n\nSe ofrece:\n- Contrato temporal a tiempo completo, de 3 meses de duración.\n- Jornada de lunes a viernes.\n- Horario intensivo de mañana en los meses de julio y agosto de 07:45 horas a 14:00 horas.\nEn septiembre de lunes a jueves de 7:45 horas a 17:45 horas, con descanso de ½ hora desayuno y una hora para comida, los viernes de 07:45 horas a 14:00 horas.\n\nLugar de trabajo: Comunidad de Madrid.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. Ref.: 3868.",
-      "url": null,
-      "detalles": {
-        "puesto": "CERRAJEROS",
-        "numero_de_plazas_a_cubrir": 1,
-        "zona": "ZONA SUR",
-        "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "jornada_laboral": "TIEMPO COMPLETO",
-        "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "02-12-2026"
       }
     }
   ]
