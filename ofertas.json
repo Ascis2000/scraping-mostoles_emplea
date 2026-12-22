@@ -1,7 +1,22 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "21/12/2026, 18:37:53",
-  "total": 37,
+  "actualizado": "22/12/2026, 16:36:06",
+  "total": 38,
   "ofertas": [
+    {
+      "titulo": "AUXILIAR DE TALLER DE IMPRESION",
+      "referencia": "4141",
+      "descripcion": "Se precisa auxliar de taller de impresión:\n\nFunciones:\n- Apoyo al oficial de taller en las tareas que se requiera.\n\nRequisitos:\n- Imprescindible permiso de conducir clase B y vehículo propio.\n- Valorable experiencia en procesos de impresión.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes.\n- Turnos rotativos de mañana, tarde y noche, en horario de mañana (07:00-15:00), de tarde (15:00-23:00) y de noche (23:00-07:00).\n- Formación a cargo de la empresa. \n\nLugar de trabajo: Humanes de Madrid.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4141.",
+      "url": null,
+      "detalles": {
+        "puesto": "Operadores de instalaciones y maquinaria fijas",
+        "numero_de_plazas_a_cubrir": 1,
+        "zona": "ZONA SUR",
+        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
+        "jornada_laboral": "TIEMPO COMPLETO",
+        "horario": "TURNO ROTATIVO",
+        "ultima_modificacion": "22-12-2026"
+      }
+    },
     {
       "titulo": "TERAPEUTA OCUPACIONAL",
       "referencia": "4140",
@@ -28,7 +43,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "21-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -43,7 +58,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -95,7 +110,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "18-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -125,7 +140,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -168,7 +183,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -183,7 +198,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "14-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -195,7 +210,7 @@ window.DATOS_EMPLEO = {
         "puesto": "PINCHES DE COCINA",
         "numero_de_plazas_a_cubrir": 10,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -240,7 +255,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "FINES DE SEMANA",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -253,7 +268,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -293,7 +308,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "30-11-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -334,7 +349,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "COMUNIDAD DE MADRID",
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO PARCIAL",
-        "ultima_modificacion": "15-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -349,7 +364,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "18-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -362,7 +377,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 2,
         "zona": "MOSTOLES",
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -374,7 +389,7 @@ window.DATOS_EMPLEO = {
         "puesto": "RECEPCIONISTAS-TELEFONISTAS EN OFICINAS, EN GENERAL",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "09-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -389,7 +404,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -404,7 +419,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -419,7 +434,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO PARCIAL",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA",
-        "ultima_modificacion": "03-11-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -449,7 +464,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "14-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -492,7 +507,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "17-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -507,7 +522,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "24-11-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     },
     {
@@ -521,7 +536,7 @@ window.DATOS_EMPLEO = {
         "zona": "COMUNIDAD DE MADRID",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
-        "ultima_modificacion": "10-12-2026"
+        "ultima_modificacion": "22-12-2026"
       }
     }
   ]
