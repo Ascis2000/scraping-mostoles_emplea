@@ -1,6 +1,6 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "22/12/2026, 16:36:06",
-  "total": 38,
+  "actualizado": "23/12/2026, 16:32:55",
+  "total": 36,
   "ofertas": [
     {
       "titulo": "AUXILIAR DE TALLER DE IMPRESION",
@@ -14,7 +14,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -47,7 +47,7 @@ window.DATOS_EMPLEO = {
       }
     },
     {
-      "titulo": "TÉCNICO DE NÓMINAS CON CERTIFICADO DE DISCAPACIDAD",
+      "titulo": "TÉCNICO/A DE NÓMINAS CON CERTIFICADO DE DISCAPACIDAD",
       "referencia": "4138",
       "descripcion": "Se precisa técnico/a de nóminas con certificado de discapacidad para el departamento de administración de personal. \n\nFunciones:\n- Elaboración de contratos, prórrogas y novaciones. \n- Tramitar la incorporación de personal que genera la relación entre empresa y trabajador. (Altas, bajas, contratos laborales, finiquitos, Seguros sociales, etc.), \n- Elaboración y ejecución de nóminas y pagos, incluidos finiquitos.\n- Presentación de seguros sociales y presentación de impuestos (111 y 190).\n- Alimentación del sistema Sage 200 para el desarrollo de la nómina.\n- Brindar atención personalizada al personal para resolver consultas y emitir documentación\n- Trámites de maternidad/paternidad/lactancia con el INSS.\n- Cálculo y comprobación de Complemento ITS\n- Actualizaciones salariales y de los convenios de empresa.\n- Asegurar el cumplimiento de los convenios y la normativa legal aplicable.\n\nRequisitos:\n- Imprescindible FP superior o grado universitario de rrhh o similar.\n- Imprescindible 1 año de experiencia en puesto similar.\n- Imprescindible certificado de discapacidad igual o superior al 33%.\n- Dominio de Sistema Red, CASIA, Contrato@ y Siltra.\n- Valorable Conocimiento y dominio de SAGE 200.\n\nSe ofrece:\n- Contrato indefinido a tiempo completo.\n- Jornada de lunes a viernes. \n- Horario de lunes a jueves de 9:00h a 18:00h y viernes de 9:00h a 15:00h.\n\nLugar de trabajo: Madrid capital - zona de Villaverde Alto-.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4138.",
       "url": null,
@@ -58,7 +58,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -74,28 +74,6 @@ window.DATOS_EMPLEO = {
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
         "ultima_modificacion": "18-12-2026"
-      }
-    },
-    {
-      "titulo": "DOCENTE PARA ITINERARIO FORMATIVO OFFICE DENTRO DEL PROGRAMA FC_DIRIGIDO PRIORITARIAMENTE A TRABAJADORES OCUPADOS EXPEDIENTE FC17-07/2025/6537TP2",
-      "referencia": "4136",
-      "descripcion": "Se precisa Docente para impartir el siguiente itinerario formativo OFFICE dentro del programa FC_DIRIGIDO PRIORITARIAMENTE A TRABAJADORES OCUPADOS EXPEDIENTE FC17-07/2025/6537TP2 compuesto por las siguientes especialidades formativas:\n\n- ADGG052PO OFFICE: WORD, EXCEL, ACCESS Y POWER POINT-V1. 60 HORAS\n- ADGG084PO WORD. NIVEL AVANZADO-V1. 40 HORAS\n\nCENTRO DE IMPARTICIÓN: CENTRO DE EMPLEO Y PROMOCIÓN ECONÓMICA TIERNO GALVÁN, C/ PINTOR VELÁZQUEZ, 68 MÓSTOLES. \nFECHA INICIO PREVISTA: 23/02/2027 FECHA FIN PREVISTA: 27/04/2027\nHORARIO: LUNES A JUEVES, DE 18.00 A 21.00 HORAS\n\nREQUISITOS EXIGIDOS (PRESCRIPCIÓN DE FORMADORES)\nTITULACIÓN REQUERIDA:\nCumplir como mínimo alguno de los siguientes requisitos:\n- Licenciado, Ingeniero, Arquitecto o el Título de Grado correspondiente u otros títulos equivalentes.\n- Diplomado, Ingeniero Técnico, Arquitecto Técnico o el Título de Grado correspondiente u otros títulos equivalentes.\n- Técnico de la familia profesional Administración y gestión o informática y comunicaciones\n- Certificados profesional de nivel 3 de las familias profesionales Administración y gestión o informática y comunicaciones.\n\nEXPERIENCIA PROFESIONAL:\n• Se requiere 1 año en el ámbito de Administración y gestión en caso de disponer de formación. \n• Se requiere 3 años en el ámbito de Administración y gestión en caso de no disponer de formación.\n\nCOMPETENCIA DOCENTE:\nCumplir como mínimo alguno de los siguientes requisitos:\n- Será necesario tener formación metodológica o experiencia docente. \n- Certificado Profesional de Docencia de la Formación Profesional para la Ocupación. \n- Máster Universitario de Formador de Formadores u otras acreditaciones oficiales equivalentes.\n\nPROCEDIMIENTO SELECTIVO\nUna vez concluido el plazo de presentación de solicitudes y recibida la documentación de participación, se iniciará la fase de valoración de experiencia docente y comprobación de los requisitos exigidos. Posteriormente, se valorará la posibilidad de llevar a cabo una entrevista personal a los candidatos preseleccionados con los perfiles más adecuados.\n\nTIPO CONTRATO: PRIORITARIAMENTE MERCANTIL\nImprescindible adjuntar\n• Vida laboral actualizada del mes en curso\n• CV actualizado en el que quede detallada la relación de la formación impartida por el candidato.\n\nFECHA FIN PUBLICACIÓN OFERTA: HASTA LAS 15:00 HORAS DEL 23 DICIEMBRE 2026.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. \nRef. 4136 adjuntar la documentación requerida por correo electrónico a la dirección agenciadecolocacion@mostolesdesarrollo.es",
-      "url": null,
-      "detalles": {
-        "puesto": "Otros profesionales de la enseñanza",
-        "numero_de_plazas_a_cubrir": 1,
-        "ultima_modificacion": "17-12-2026"
-      }
-    },
-    {
-      "titulo": "DOCENTE PARA ITINERARIO FORMATIVO ADMINISTRACIÓN-RECURSOS HUMANOS DENTRO PROGRAMA FC17-07/2025/66539SP2 / FC17-07/2025/6537TP2",
-      "referencia": "4135",
-      "descripcion": "Se precisa Docente para impartir el siguiente itinerario formativo ADMINISTRACIÓN- RECURSOS HUMANOS dentro del programa FC_DIRIGIDO PRIORITARIAMENTE A TRABAJADORES OCUPADOS EXPEDIENTES FC17-07/2025/66539SP2 / FC17-07/2025/ 6537TP2 compuesto por las siguientes especialidades formativas:\n\n- ADGD0031 Gestión de Recursos Humanos. 60 HORAS\n- ADGD092PO Entrevista de selección de personal. 25 HORAS\n- ADGD0018 Nóminas y seguridad social I. 30 HORAS\n- ADGD0027 Nóminas y seguridad social II. 30 HORAS\n\nCENTRO DE IMPARTICIÓN: CENTRO DE EMPLEO Y PROMOCIÓN ECONÓMICA TIERNO GALVÁN, C/ PINTOR VELÁZQUEZ, 68. MÓSTOLES\nFECHA INICIO PREVISTA: 15/02/2027 FECHA FIN PREVISTA: 31/05/2027\nHORARIO: LUNES A JUEVES, DE 18.00 A 21.00 HORAS\n\nREQUISITOS EXIGIDOS (PRESCRIPCIÓN DE FORMADORES)\nTITULACIÓN REQUERIDA:\nCumplir como mínimo alguno de los siguientes requisitos:\n- Licenciado, Ingeniero, Arquitecto o el Título de Grado correspondiente u otros títulos equivalentes.\n- Diplomado, Ingeniero Técnico, Arquitecto Técnico o el Título de Grado correspondiente u otros títulos equivalentes.\n- Técnico Superior de la familia profesional Administración y gestión. \n- Certificados profesional de nivel 3 de la familia profesional Administración y gestión.\n\nEXPERIENCIA PROFESIONAL:\n• Se requiere 1 año en el ámbito de Administración y gestión en caso de disponer de formación. \n• Se requiere 3 años en el ámbito de Administración y gestión en caso de no disponer de formación.\n\nCOMPETENCIA DOCENTE:\nCumplir como mínimo alguno de los siguientes requisitos:\n- Será necesario tener formación metodológica o experiencia docente. \n- Certificado Profesional de Docencia de la Formación Profesional para la Ocupación. \n- Máster Universitario de Formador de Formadores u otras acreditaciones oficiales equivalentes.\n\nPROCEDIMIENTO SELECTIVO\nUna vez concluido el plazo de presentación de solicitudes y recibida la documentación de participación, se iniciará la fase de valoración de experiencia docente y comprobación de los requisitos exigidos. Posteriormente, se valorará la posibilidad de llevar a cabo una entrevista personal a los candidatos preseleccionados con los perfiles más adecuados.\nTIPO CONTRATO: PRIORITARIAMENTE MERCANTIL\nImprescindible adjuntar\n• Vida laboral actualizada del mes en curso\n• CV actualizado en el que quede detallada la relación de la formación impartida por el candidato.\n\nFECHA FIN PUBLICACIÓN OFERTA: HASTA LAS 15:00 HORAS DEL 23 DICIEMBRE 2026.\n\nLas personas interesadas:\nDeben darse de ALTA en www.mostolesemplea.es. Portal de la Agencia\nComprobar que reúnen las condiciones exigidas para el puesto y aplicar en esta oferta. \nRef. 4135 adjuntar la documentación requerida por correo electrónico a la dirección agenciadecolocacion@mostolesdesarrollo.es",
-      "url": null,
-      "detalles": {
-        "puesto": "Otros profesionales de la enseñanza",
-        "numero_de_plazas_a_cubrir": 1,
-        "ultima_modificacion": "17-12-2026"
       }
     },
     {
@@ -149,11 +127,11 @@ window.DATOS_EMPLEO = {
       "descripcion": "Se preciosa mozo/a de almacén para empresa de soldadura. \n\nFunciones: \n- Gestión de compras y recambios. \n- Albaranes. \n- recepción y entrega de mercancía.\n- carga y descarga de mercancía. \n\nRequisitos: \n- Imprescindible carnet de conducir. \n- Valorable contar con experiencia en el sector.\n- Valorable contar con conocimientos básicos en soldadura. \n\nSe ofrece: \n- Contrato indefinido a tiempo completo. \n- Jornada de Lunes a viernes. \n- Horario de lunes a jueves de 8:00h a 17:00h con tiempo correspondiente para comer, y viernes de 8:00h a 14:00h. \n\nLugar de trabajo: Leganés. \n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4129.",
       "url": null,
       "detalles": {
-        "puesto": "",
+        "puesto": "MOZOS DE CARGA Y DESCARGA, ALMACÉN Y/O MERCADO DE ABASTOS",
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "21-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -293,7 +271,7 @@ window.DATOS_EMPLEO = {
         "puesto": "Profesores de enseñanza primaria",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO PARCIAL",
-        "ultima_modificacion": "21-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -389,7 +367,7 @@ window.DATOS_EMPLEO = {
         "puesto": "RECEPCIONISTAS-TELEFONISTAS EN OFICINAS, EN GENERAL",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -419,7 +397,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
@@ -479,7 +457,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "16-12-2026"
+        "ultima_modificacion": "23-12-2026"
       }
     },
     {
