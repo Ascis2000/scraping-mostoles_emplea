@@ -1,7 +1,21 @@
 window.DATOS_EMPLEO = {
-  "actualizado": "28/12/2026, 19:38:15",
-  "total": 36,
+  "actualizado": "29/12/2026, 17:15:03",
+  "total": 37,
   "ofertas": [
+    {
+      "titulo": "DEPENDIENTE/A PARA TIENDA DE TÉ",
+      "referencia": "4142",
+      "descripcion": "Se precisa dependiente/a para tienda de té de especialidad. \n\nFunciones:\n- Atención de público\n- Asesoramiento sobre artículos de té/café. \n- Apertura, cierre y mantenimiento de tienda.\n- Control de stock y reposición.\n- Preparación de té y café para llevar. \n\nRequisitos:\n- Formación mínima ESO. \n- Imprescindible contar con experiencia demostrable en atención al/la cliente/a.\n- Valorable conocimientos sobre diferentes tés.\n- Valorable residir en Móstoles.\n\nse ofrece: \n- Contrato indefinido a tiempo parcial con conversión a tiempo completo.\n- Jornada de lunes a sábado.\n- Horario de 10:00h a 13:30h y de 17:00h a 20:00h.\n\nLugar de trabajo: Móstoles.\n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4133.",
+      "url": null,
+      "detalles": {
+        "puesto": "Vendedores en tiendas y almacenes",
+        "numero_de_plazas_a_cubrir": 1,
+        "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO PARCIAL",
+        "jornada_laboral": "TIEMPO COMPLETO",
+        "horario": "MAÑANA Y TARDE",
+        "ultima_modificacion": "29-12-2026"
+      }
+    },
     {
       "titulo": "AUXILIAR DE TALLER DE IMPRESION",
       "referencia": "4141",
@@ -14,7 +28,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "TURNO ROTATIVO",
-        "ultima_modificacion": "23-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -58,7 +72,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "23-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -73,7 +87,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "18-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -88,7 +102,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -109,16 +123,16 @@ window.DATOS_EMPLEO = {
     {
       "titulo": "ENCARGADO/A DE  PRODUCCIÓN GRÁFICA",
       "referencia": "4130",
-      "descripcion": "Se precisa encargado de producción gráfica. \n\nFunciones:\n- Supervisar la producción gráfica.\n- Verificar el funcionamiento de la impresión. \n- Asegurar la adecuada impresión y producción de los trabajos. \n\nRequisitos:\n- Imprescindible vehículo propio para acceder a las instalaciones. \n- Imprescindible experiencia en producción gráfica. \n- Valorable formación en el sector. \n\nSe ofrece: \n- Contrato indefinido a tiempo completo. \n- Jornada de lunes a viernes en horario de mañana de 7:00h a 15:00h.\n\nLugar de trabajo: Humanes. \n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4130.",
+      "descripcion": "Se precisa encargado de producción gráfica. \n\nFunciones:\n- Supervisar la producción gráfica.\n- Verificar el funcionamiento de la impresión. \n- Asegurar la adecuada impresión y producción de los trabajos. \n\nRequisitos:\n- Imprescindible vehículo propio para acceder a las instalaciones. \n- Imprescindible experiencia en producción gráfica. \n- Valorable formación en el sector. \n\nSe ofrece: \n- Contrato indefinido a tiempo completo. \n- Jornada de lunes a viernes en horario de mañana de 7:00h a 15:00h.\n\nLugar de trabajo: Humanes de Madrid. \n\nLas personas interesadas deberán de darse de ALTA en la aplicación www.mostolesemplea.es\nAsegurarse de reunir los requisitos exigidos por la empresa y aplicar en la oferta de Ref. 4130.",
       "url": null,
       "detalles": {
-        "puesto": "",
+        "puesto": "Oficiales y operarios de las artes gráficas",
         "numero_de_plazas_a_cubrir": 1,
         "zona": "MADRID CAPITAL Y ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "INDIFERENTE",
         "horario": "MAÑANA",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -131,7 +145,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 1,
         "zona": "ZONA SUR",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "23-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -188,7 +202,7 @@ window.DATOS_EMPLEO = {
         "puesto": "PINCHES DE COCINA",
         "numero_de_plazas_a_cubrir": 10,
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -299,7 +313,7 @@ window.DATOS_EMPLEO = {
         "numero_de_plazas_a_cubrir": 3,
         "zona": "MOSTOLES",
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "30-11-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -342,7 +356,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "22-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -367,7 +381,7 @@ window.DATOS_EMPLEO = {
         "puesto": "RECEPCIONISTAS-TELEFONISTAS EN OFICINAS, EN GENERAL",
         "numero_de_plazas_a_cubrir": 1,
         "tipo_de_contrato": "CONTRATO INDEFINIDO A TIEMPO COMPLETO",
-        "ultima_modificacion": "23-12-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
@@ -427,7 +441,7 @@ window.DATOS_EMPLEO = {
         "tipo_de_contrato": "CONTRATO TEMPORAL A TIEMPO COMPLETO",
         "jornada_laboral": "TIEMPO COMPLETO",
         "horario": "MAÑANA Y TARDE",
-        "ultima_modificacion": "03-11-2026"
+        "ultima_modificacion": "29-12-2026"
       }
     },
     {
